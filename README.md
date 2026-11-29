@@ -4,8 +4,6 @@ Roll No: `1024160114`
 
 ## Structure
 - Root folder: Jupyter notebooks (`1024160114_Assignment_1.ipynb` to `1024160114_Assignment_10.ipynb`)
-- `PDFs/`: Assignment question sheets
-- `PPTs/`: Reference lecture slides
 
 ## Assignments
 1. `1024160114_Assignment_1.ipynb` - Python Basics
